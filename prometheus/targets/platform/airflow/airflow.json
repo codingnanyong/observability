@@ -1,0 +1,126 @@
+[
+    { 
+      "targets": ["registry.example.com:9102"], 
+      "labels": { 
+        "corporation": "HQ", 
+        "service": "airflow", 
+        "component": "airflow",
+        "category": "platform",
+        "server": "DWServer"
+      } 
+    },
+    { 
+      "targets": ["registry.example.com:9121"], 
+      "labels": { 
+        "corporation": "HQ", 
+        "service": "airflow", 
+        "component": "redis",
+        "category": "platform",
+        "server": "DWServer"
+      } 
+    },
+    { 
+        "targets": ["registry.example.com:9188"], 
+        "labels": { 
+          "corporation": "HQ", 
+          "service": "airflow", 
+          "component": "postgresql",
+          "category": "platform",
+          "server": "DWServer"
+        } 
+      },
+
+      {
+        "targets": ["192.0.2.177:9102"],
+        "labels": {
+          "corporation": "JJ",
+          "service": "airflow",
+          "component": "airflow",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["192.0.2.177:9121"],
+        "labels": {
+          "corporation": "JJ",
+          "service": "airflow",
+          "component": "redis",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["192.0.2.177:9187"],
+        "labels": {
+          "corporation": "JJ",
+          "service": "airflow",
+          "component": "postgresql",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+
+
+      {
+        "targets": ["192.0.2.197:9102"],
+        "labels": {
+          "corporation": "CKP",
+          "service": "airflow",
+          "component": "airflow",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["192.0.2.197:9121"],
+        "labels": {
+          "corporation": "CKP",
+          "service": "airflow",
+          "component": "redis",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["192.0.2.197:9187"],
+        "labels": {
+          "corporation": "CKP",
+          "service": "airflow",
+          "component": "postgresql",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+
+      {
+        "targets": ["20.20.17.69:9102"],
+        "labels": {
+          "corporation": "JJ2",
+          "service": "airflow",
+          "component": "airflow",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["20.20.17.69:9121"],
+        "labels": {
+          "corporation": "JJ2",
+          "service": "airflow",
+          "component": "redis",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      },
+      {
+        "targets": ["20.20.17.69:9187"],
+        "labels": {
+          "corporation": "JJ2",
+          "service": "airflow",
+          "component": "postgresql",
+          "category": "platform",
+          "server": "DataCollector"
+        }
+      }
+  ] 

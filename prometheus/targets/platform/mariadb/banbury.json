@@ -1,0 +1,22 @@
+[
+    {
+      "targets": ["192.0.2.233:9104"],
+      "labels": {
+        "corporation": "JJ",
+        "service": "MariaDB",
+        "component": "mysqld_exporter",
+        "category": "platform",
+        "server": "Banbury#1"
+      }
+    },
+    {
+      "targets": ["192.0.2.106:9104"],
+      "labels": {
+        "corporation": "JJ",
+        "service": "MariaDB",
+        "component": "mysqld_exporter",
+        "category": "platform",
+        "server": "Banbury#3"
+      }
+    }
+  ] 

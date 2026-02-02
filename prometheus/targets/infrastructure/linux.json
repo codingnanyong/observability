@@ -1,0 +1,52 @@
+[
+  {
+    "targets": ["registry.example.com:9100"],
+    "labels": {
+      "corporation": "HQ",
+      "service": "Linux",
+      "component": "node_exporter",
+      "category": "infrastructure",
+      "server": "DWServer"
+    }
+  },
+  {
+    "targets": ["registry.example.com:9100"],
+    "labels": {
+      "corporation": "HQ",
+      "service": "Linux",
+      "component": "node_exporter",
+      "category": "infrastructure",
+      "server": "InfraWatchServer"
+    }
+  },
+  {
+    "targets": ["192.0.2.177:9100"],
+    "labels": {
+      "corporation": "JJ",
+      "service": "Linux",
+      "component": "node_exporter",
+      "category": "infrastructure",
+      "server": "DataCollector"
+    }
+  },
+  {
+    "targets": ["192.0.2.197:9100"],
+    "labels": {
+      "corporation": "CKP",
+      "service": "Linux",
+      "component": "node_exporter",
+      "category": "infrastructure",
+      "server": "DataCollector"
+    }
+  },
+  {
+    "targets": ["20.20.17.69:9100"],
+    "labels": {
+      "corporation": "JJ2",
+      "service": "Linux",
+      "component": "node_exporter",
+      "category": "infrastructure",
+      "server": "DataCollector"
+    }
+  }
+] 

@@ -1,0 +1,12 @@
+[
+  {
+    "targets": ["registry.example.com:80"],
+    "labels": {
+      "corporation": "HQ",
+      "service": "OpenAPI",
+      "component": "openapi",
+      "category": "service",
+      "server": "DWServer"
+    }
+  }
+] 
